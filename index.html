@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Autora del documento -->
+    <meta name="author" content="sepulvedag.paulina@gmail.com">
+    <!-- Título del documento -->
+    <title>Página de perfil</title>
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="static/css/styles.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="navbar-left">
+            <span class="logo">Perfil</span>
+        </div>
+        <nav class="navbar-right">
+            <a href="#">Inicio</a>
+            <a href="#">Mi Perfil</a>
+            <a href="#">Encontrar Conexiones</a>
+            <button class="btn-primary">Cerrar Sesión</button>
+        </nav>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="main">
+        <div class="content">
+            <!-- COLUMNA IZQUIERDA -->
+            <section class="left-column">
+                <!-- TARJETA PERFIL -->
+                <article class="card profile-card">
+                    <div class="profile-banner"></div>
+                    <div class="profile-content">
+                        <img class="avatar" src="static/images/Pipo.jpg" alt="Pipo" />
+
+                        <h1 class="profile-name">Filipo Nicolás Sepúlveda González (Pipo)</h1>
+
+                        <p class="profile-location">
+                            Santiago, Chile
+                            <br><br />
+                            Soy un perrito feliz, que sólo vino a dar amor al mundo.
+                        </p>
+
+                        <p class="profile-bio">
+                            Experto catador de pollito, amante de las siestas y la compañía de mi familia.
+
+                        </p>
+
+                        <a href="#" class="edit-link">Edit profile</a>
+                    </div>
+                </article>
+
+                <!-- TARJETA EDUCACIÓN -->
+                <article class="card">
+                    <h2 class="card-title">Educación</h2>
+                    <p class="edu-title">Universidad de la vida - Magíster en tiernología</p>
+                    <p class="edu-date">Julio 2014 - Actualidad</p>
+                    <p class="edu-info">Eterno estudiante del amor</p>
+                </article>
+            </section>
+
+            <!-- COLUMNA DERECHA -->
+            <div class="right-column">
+                <!-- SOLICITUDES DE CONEXIÓN -->
+                <article class="card">
+                    <h2 class="card-title">Solicitudes de Conexión (2)</h2>
+
+                    <div class="request-row">
+                        <div class="request-user">
+                            <img class="mini-avatar" src="static/images/chloe.png" alt="Chloe" />
+                            <span>Chloe Sepúlveda</span>
+                        </div>
+                        <div class="request-actions">
+                            <button class="icon-btn accept">✓</button>
+                            <button class="icon-btn reject">✕</button>
+                        </div>
+                    </div>
+
+                    <div class="request-row">
+                        <div class="request-user">
+                            <img class="mini-avatar" src="static/images/Sophie.png" alt="Sophie" />
+                            <span>Sophie Sepúlveda</span>
+                        </div>
+                        <div class="request-actions">
+                            <button class="icon-btn accept">✓</button>
+                            <button class="icon-btn reject">✕</button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- TUS CONEXIONES -->
+                <article class="card">
+                    <h2 class="card-title">Tus Conexiones (500+)</h2>
+
+                    <ul class="connections-list">
+                        <li class="connection-item">
+                            <img class="mini-avatar" src="static/images/Canela.jpg" alt="Canela" />
+                            <span>Canela L.</span>
+                        </li>
+                        <li class="connection-item">
+                            <img class="mini-avatar" src="static/images/Loki.jpg" alt="Loki" />
+                            <span>Loki P.</span>
+                        </li>
+                        <li class="connection-item">
+                            <img class="mini-avatar" src="static/images/Pupi.jpg" alt="Pupi" />
+                            <span>Pupi S.</span>
+                        </li>
+                        <li class="connection-item">
+                            <img class="mini-avatar" src="static/images/Rufus.jpg" alt="Rufus" />
+                            <span>Rufus H.</span>
+                        </li>
+                        <li class="connection-item">
+                            <img class="mini-avatar" src="static/images/Amy.jpg" alt="Amy" />
+                            <span>Amy B.</span>
+                        </li>
+                        <li class="connection-item">
+                            <img class="mini-avatar" src="static/images/Emi.jpg" alt="Emi" />
+                            <span>Emi G.</span>
+                        </li>
+                    </ul>
+                </article>
+            </div>
+        </div>
+    </main>
+
+</body>
+
+</html>
+
